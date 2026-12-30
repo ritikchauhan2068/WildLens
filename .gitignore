@@ -1,0 +1,16 @@
+# big or generated files: weights go in a GitHub Release, data is downloaded by step 1
+data/*
+!data/.gitkeep
+runs/
+outputs/
+*.pt
+*.part
+# local environment
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# passwords and keys never go to GitHub
+.env
+.streamlit/secrets.toml

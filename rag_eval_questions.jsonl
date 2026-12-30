@@ -1,0 +1,30 @@
+{"question": "What is the conservation status of the African elephant?", "relevant": ["species_elephant"]}
+{"question": "Why does ivory poaching matter for elephants?", "relevant": ["species_elephant"]}
+{"question": "Are lions active at night?", "relevant": ["species_lion"]}
+{"question": "What threats do Serengeti lions face?", "relevant": ["species_lion"]}
+{"question": "Is it unusual to see a cheetah at night?", "relevant": ["species_cheetah"]}
+{"question": "What does it mean if a hippo is far from water in daytime?", "relevant": ["species_hippopotamus"]}
+{"question": "When do wildebeest calve on the southern plains?", "relevant": ["species_wildebeest"]}
+{"question": "Why are large wildebeest herds normal on camera traps?", "relevant": ["species_wildebeest"]}
+{"question": "Are spotted hyenas nocturnal?", "relevant": ["species_hyenaspotted"]}
+{"question": "What could several hyenas gathering in one place indicate?", "relevant": ["species_hyenaspotted", "guide_snares_bushmeat"]}
+{"question": "Is the giraffe a threatened species?", "relevant": ["species_giraffe"]}
+{"question": "Where do black rhinos live in the Serengeti?", "relevant": ["species_rhinoceros"]}
+{"question": "Do warthogs come out at night?", "relevant": ["species_warthog"]}
+{"question": "What is the IUCN status of plains zebra?", "relevant": ["species_zebra"]}
+{"question": "Why is any African wild dog sighting important?", "relevant": ["species_wilddog"]}
+{"question": "What should rangers do when a person is detected on a camera at night?", "relevant": ["guide_human_presence"]}
+{"question": "Should images of people from camera traps be published?", "relevant": ["guide_human_presence"]}
+{"question": "How do wire snares affect Serengeti wildlife?", "relevant": ["guide_snares_bushmeat"]}
+{"question": "What signs of snaring can a camera trap show?", "relevant": ["guide_snares_bushmeat"]}
+{"question": "What does a vehicle at night on a camera trap mean?", "relevant": ["guide_vehicles"]}
+{"question": "Is an anomaly flag proof of a problem?", "relevant": ["guide_unusual_sightings"]}
+{"question": "Why might a species appear at a new camera site?", "relevant": ["guide_unusual_sightings"]}
+{"question": "Why are most camera trap images empty?", "relevant": ["guide_empty_frames"]}
+{"question": "How many camera traps did Snapshot Serengeti use?", "relevant": ["guide_serengeti_context"]}
+{"question": "When are the long rains in the Serengeti?", "relevant": ["guide_serengeti_context"]}
+{"question": "Which predator does the Thomson's gazelle fear most?", "relevant": ["species_gazellethomsons"]}
+{"question": "Do buffalo carry diseases shared with cattle?", "relevant": ["species_buffalo"]}
+{"question": "Are baboons ever active at night?", "relevant": ["species_baboon"]}
+{"question": "What is a kori bustard and is it threatened?", "relevant": ["species_koribustard"]}
+{"question": "Is the leopard often seen on camera traps?", "relevant": ["species_leopard"]}

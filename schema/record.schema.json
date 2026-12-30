@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WildLens ecological record (one per camera-trap image)",
+  "description": "Made by pipeline.process_image(). Saved one per line in records.jsonl.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "image",
+    "site",
+    "timestamp",
+    "empty",
+    "observations",
+    "anomalies",
+    "threat_level",
+    "summary"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    },
+    "photo_id": {
+      "type": "string",
+      "description": "MD5 of the uploaded file (added by the app, so two photos with the same name stay separate)"
+    },
+    "site": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "timestamp": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "YYYY-MM-DD HH:MM:SS"
+    },
+    "time_of_day": {
+      "enum": [
+        "day",
+        "twilight",
+        "night",
+        "unknown"
+      ]
+    },
+    "infrared": {
+      "type": "boolean",
+      "description": "night photo taken with the infrared flash (grey image)"
+    },
+    "image_quality": {
+      "enum": [
+        "sharp",
+        "blurry"
+      ],
+      "description": "from Laplacian variance (edge strength)"
+    },
+    "empty": {
+      "type": "boolean",
+      "description": "no animal, person or vehicle above the detection threshold"
+    },
+    "detections": {
+      "type": "array",
+      "description": "one per MegaDetector box",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "confidence",
+          "box"
+        ],
+        "properties": {
+          "category": {
+            "enum": [
+              "animal",
+              "person",
+              "vehicle"
+            ]
+          },
+          "confidence": {
+            "type": "number"
+          },
+          "box": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "[x, y, width, height], each 0-1 of the image size"
+          },
+          "partial": {
+            "type": "boolean",
+            "description": "box touches the image edge (animal partly outside)"
+          },
+          "species": {
+            "type": "string"
+          },
+          "species_confidence": {
+            "type": "number"
+          },
+          "behaviours": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "description": "one per species in the image",
+      "items": {
+        "type": "object",
+        "required": [
+          "species",
+          "count"
+        ],
+        "properties": {
+          "species": {
+            "type": "string"
+          },
+          "common_name": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "behaviours": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "standing",
+                "resting",
+                "moving",
+                "eating",
+                "interacting"
+              ]
+            }
+          },
+          "behaviour_scores": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            }
+          },
+          "confidence": {
+            "type": "number"
+          },
+          "threatened": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "IUCN status if threatened"
+          }
+        }
+      }
+    },
+    "anomalies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "severity",
+          "message"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "species_not_seen_at_site",
+              "rare_at_site",
+              "unusual_time",
+              "unusual_group_size",
+              "human_presence",
+              "vehicle_presence",
+              "needs_review"
+            ]
+          },
+          "severity": {
+            "enum": [
+              "info",
+              "warn",
+              "alert"
+            ]
+          },
+          "species": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "threat_level": {
+      "enum": [
+        "none",
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "description": "RAG passages cited as [n] in the summary",
+      "items": {
+        "type": "object",
+        "properties": {
+          "n": {
+            "type": "integer"
+          },
+          "doc_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "summary_mode": {
+      "enum": [
+        "template",
+        "extractive",
+        "llm"
+      ]
+    }
+  }
+}

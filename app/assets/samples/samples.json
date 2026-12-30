@@ -1,0 +1,50 @@
+{
+ "elephant": {
+  "file": "elephant.jpg",
+  "name": "S1_H13_R1_PICT0126.JPG",
+  "site": "H13",
+  "timestamp": "2010-10-14 15:00:44"
+ },
+ "zebra": {
+  "file": "zebra.jpg",
+  "name": "S1_E03_R6_PICT0105.JPG",
+  "site": "E03",
+  "timestamp": "2010-10-01 16:26:00"
+ },
+ "giraffe": {
+  "file": "giraffe.jpg",
+  "name": "S1_D07_R3_PICT0081.JPG",
+  "site": "D07",
+  "timestamp": "2010-08-13 12:58:58"
+ },
+ "lion": {
+  "file": "lion.jpg",
+  "name": "S1_J12_R1_PICT2196.JPG",
+  "site": "J12",
+  "timestamp": "2010-10-07 15:16:08"
+ },
+ "cheetah": {
+  "file": "cheetah.jpg",
+  "name": "S1_I13_R1_PICT0496.JPG",
+  "site": "I13",
+  "timestamp": "2010-09-25 12:20:20"
+ },
+ "buffalo": {
+  "file": "buffalo.jpg",
+  "name": "S1_F02_R4_PICT1756.JPG",
+  "site": "F02",
+  "timestamp": "2010-10-28 09:01:06"
+ },
+ "impala": {
+  "file": "impala.jpg",
+  "name": "S1_E02_R3_PICT0043.JPG",
+  "site": "E02",
+  "timestamp": "2010-08-14 10:28:54"
+ },
+ "wildebeest": {
+  "file": "wildebeest.jpg",
+  "name": "S1_E06_R4_PICT1661.JPG",
+  "site": "E06",
+  "timestamp": "2010-10-30 14:08:30"
+ }
+}

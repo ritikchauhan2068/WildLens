@@ -1,0 +1,33 @@
+# WildLens theme: "field journal"
+[theme]
+base = "light"
+primaryColor = "#1F5A3A"              # forest green
+backgroundColor = "#F5F7F2"
+secondaryBackgroundColor = "#EEF2EA"
+textColor = "#18241C"
+borderColor = "#E2E7DD"
+linkColor = "#1F5A3A"
+greenColor = "#1F5A3A"
+redColor = "#B03A2E"
+blueColor = "#2E6FA8"
+orangeColor = "#A66A00"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, sans-serif"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap, serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap, monospace"
+baseRadius = "8px"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#F5F7F2"
+chartCategoricalColors = ["#1F5A3A", "#4F8A63", "#9DBFA5", "#2E6FA8", "#A66A00", "#5B6B60"]
+
+[theme.sidebar]
+backgroundColor = "#FBFCFA"
+secondaryBackgroundColor = "#EEF2EA"
+
+[server]
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
